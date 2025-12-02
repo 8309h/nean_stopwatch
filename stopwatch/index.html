@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Stopwatch</title>
+
+  <!-- Prevent favicon 404 -->
+  <link rel="icon" href="data:," />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+    <header class="top-bar">
+      <h1 class="title">Neon Stopwatch</h1>
+      <button id="themeToggle" class="theme-toggle">🌙 Dark</button>
+    </header>
+
+    <div class="stopwatch-card">
+      <!-- Timer -->
+      <div class="timer-circle">
+        <svg class="progress-ring" viewBox="0 0 240 240">
+          <circle
+            class="progress-ring__background"
+            cx="120"
+            cy="120"
+            r="100"
+          ></circle>
+          <circle
+            class="progress-ring__circle"
+            cx="120"
+            cy="120"
+            r="100"
+          ></circle>
+        </svg>
+        <div class="timer-display" id="display">00:00:00</div>
+      </div>
+
+      <!-- Controls -->
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resumeBtn">Resume</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+      <div class="buttons single">
+        <button id="lapBtn">Lap</button>
+      </div>
+
+      <!-- Laps & History -->
+      <div class="bottom-section">
+        <div class="laps">
+          <h2>Laps</h2>
+          <ul id="lapsList"></ul>
+        </div>
+
+        <div class="history">
+          <div class="history-header">
+            <h2>History</h2>
+            <button id="clearHistoryBtn" class="small-btn">Clear</button>
+          </div>
+          <ul id="historyList"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
